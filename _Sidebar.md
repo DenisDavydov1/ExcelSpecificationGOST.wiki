@@ -1,4 +1,5 @@
 ## Revit по ГОСТ
+* [Главная](https://github.com/mandarin10101/RevitToGOST/wiki)
 * [О плагине](https://github.com/mandarin10101/RevitToGOST/wiki/Информация-о-плагине)
 * [Установка](https://github.com/mandarin10101/RevitToGOST/wiki/Установка)
 ## Экспорт в Excel
