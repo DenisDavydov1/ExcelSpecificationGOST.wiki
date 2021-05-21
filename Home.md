@@ -1,4 +1,4 @@
-<img align="right" width="100" height="100" src="https://raw.githubusercontent.com/mandarin10101/RevitToGOST/master/Srcs/RevitToGOST_AppStore_Publishers.png">
+<img align="right" width="100" height="100" src="https://raw.githubusercontent.com/DenisDavydov1/ExcelSpecificationGOST/master/Srcs/ExcelSpecificationGOST_AppStore_Publishers.png">
 Спецификация в Excel по ГОСТ – это бесплатный плагин для Autodesk Revit, созданный для облегчения процесса подготовки проектно-сметной документации для проекта строительства. Плагин позволяет в несколько кликов создать комплект документации, состоящий из титульного листа и спецификации, оформленных в соответствии с ГОСТ. Текущая версия плагина поддерживает экспорт документации только в Excel.
 
 ## Особенности этого плагина
